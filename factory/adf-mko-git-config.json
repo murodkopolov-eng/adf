@@ -1,0 +1,16 @@
+{
+	"name": "adf-mko-git-config",
+	"properties": {
+		"trustModeClaimForMi": {
+			"value": "Disabled",
+			"editable": true,
+			"isExplicitlySet": false
+		}
+	},
+	"location": "centralus",
+	"identity": {
+		"type": "SystemAssigned",
+		"principalId": "31346f82-f67a-4cce-a790-4305f1149443",
+		"tenantId": "367903b8-6a82-4732-a113-5e58d801df73"
+	}
+}

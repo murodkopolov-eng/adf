@@ -1,0 +1,24 @@
+{
+	"$schema": "https://schema.management.azure.com/schemas/2015-01-01/deploymentParameters.json#",
+	"contentVersion": "1.0.0.0",
+	"parameters": {
+		"factoryName": {
+			"value": "adf-mko-git-config"
+		},
+		"Students DB_password": {
+			"value": ""
+		},
+		"Students TXT_connectionString": {
+			"value": ""
+		},
+		"Students DB_properties_typeProperties_server": {
+			"value": "mkosqldatabase001.database.windows.net"
+		},
+		"Students DB_properties_typeProperties_database": {
+			"value": "sales_db1"
+		},
+		"Students DB_properties_typeProperties_userName": {
+			"value": "mkosqladmin"
+		}
+	}
+}
